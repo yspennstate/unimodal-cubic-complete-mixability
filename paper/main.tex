@@ -32,9 +32,9 @@
 A distribution is $3$-completely mixable if it is the common distribution
 of three random variables whose sum is constant. We show that every unimodal
 probability density on $[0,1]$ that is a polynomial of degree at most three
-and has mean $1/3$, the boundary mean, that is, the smallest mean of a $3$-completely mixable
-distribution whose support has endpoints $0$ and $1$, is
-$3$-completely mixable. Such a density is either decreasing, and then
+and has mean $1/3$ is $3$-completely mixable. This mean is the boundary
+mean, the smallest mean of a $3$-completely mixable distribution whose
+support has endpoints $0$ and $1$. Such a density is either decreasing, and then
 $3$-completely mixable by a theorem of Wang and Wang, or a mixture of
 two decreasing densities and one explicit $3$-completely mixable density with
 an interior mode. Every $3$-completely mixable density $f$ on $[0,1]$ with mean
@@ -116,9 +116,11 @@ $1/3$, but is not $3$-CM.
 The density in Theorem~\ref{thm:sharp} is given in~\eqref{eq:p}. By
 reflection $x\mapsto1-x$, both theorems hold at the other boundary mean
 $2/3$, and by affine maps at the boundary means of any interval $[a,b]$.
-For $n=3$ and cubic densities at a boundary mean, Theorem~\ref{thm:main}
-answers Question~(1) of the author's earlier paper~\cite[Section~6]{Shm26} in
-the affirmative (see the end of this section).
+For $n=3$ and unimodal polynomial densities of degree at most three at a
+boundary mean, Theorem~\ref{thm:main} answers Question~(1) of the author's
+earlier paper~\cite[Section~6]{Shm26} in the affirmative (see the end of this
+section). The density $r$ below is the boundary-mean companion of the example
+at mean $1/2$ in~\cite[Theorem~1.4]{Shm26}.
 
 We call a density on $[0,1]$ that is a polynomial of degree at most three a
 \emph{cubic density}. Let $g$ be a unimodal cubic density with mean $1/3$
@@ -591,7 +593,7 @@ The author holds equity in Heights Labs and in Convex Nexus Capital and has a ma
 
 \section*{Declaration of generative AI and AI-assisted technologies}
 
-This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are Lemma~\ref{lem:necessary} with the endpoint condition $f(0)\ge4f(1)$ and the two examples of Section~\ref{sec:examples} (an example at mean $1/2$ is in~\cite[Theorem~1.4]{Shm26}). The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
+This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are inequality~\eqref{eq:nec2} of Lemma~\ref{lem:necessary}, with the endpoint condition $f(0)\ge4f(1)$, and the two examples of Section~\ref{sec:examples} (an example at mean $1/2$ is in~\cite[Theorem~1.4]{Shm26}). The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
 
 \section*{Data and code availability}
 
