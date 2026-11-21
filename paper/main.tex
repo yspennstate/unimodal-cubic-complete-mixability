@@ -137,11 +137,11 @@ g=-\frac{3g'(1)}4\,A+6g(1)\,B+\frac{g'(0)}4\,H,\qquad
 -\frac{3g'(1)}4+6g(1)+\frac{g'(0)}4=1,
 \]
 where
-\[
+\begin{equation}\label{eq:ABH}
 A(x)=\tfrac{16}9-4x^2+\tfrac{20}9x^3,\qquad
 B(x)=\tfrac{11}6-5x^2+\tfrac{10}3x^3,\qquad
 H(x)=\tfrac43(1-x)^2(1+5x)
-\]
+\end{equation}
 are densities with mean $1/3$. The weights are nonnegative: $g(1)\ge 0$ because $g$ is a density, and
 $g'(0)\ge 0\ge g'(1)$ because $g$ is unimodal with an interior mode. So $g$
 is a mixture of $A$, $B$ and $H$. The densities $A$ and $B$ are decreasing with mean $1/3$, so they are
@@ -265,13 +265,8 @@ Put $u=g'(0)$, $v=-g'(1)$ and $w=g(1)$. Then \eqref{eq:general} gives
 u=g'(0)=-2-c-\frac{9d}{10},\qquad v=-g'(1)=2-c-\frac{21d}{10},\qquad
 w=g(1)=\frac c6+\frac{3d}{10}.
 \end{equation}
-Let
-\[
-A(x)=\tfrac{16}9-4x^2+\tfrac{20}9x^3,\qquad
-B(x)=\tfrac{11}6-5x^2+\tfrac{10}3x^3,\qquad
-H(x)=\tfrac43(1-x)^2(1+5x).
-\]
-Each of $A$, $B$ and $H$ has integral $1$ and mean $1/3$. Their derivatives are
+Let $A$, $B$ and $H$ be the polynomials of~\eqref{eq:ABH}.
+Each of them has integral $1$ and mean $1/3$. Their derivatives are
 \[
 A'(x)=-\tfrac43x(6-5x),\qquad B'(x)=-10x(1-x),\qquad
 H'(x)=4(1-x)(1-5x).
@@ -493,10 +488,7 @@ that $s'=t$. This gives
 and, as in the proof above, $f(0)\ge2f(1)$. Inequality~\eqref{eq:nec2}
 removes the factor $2$ in this case, and the example $r$ of
 Section~\ref{sec:examples} satisfies~\eqref{eq:wang} for every
-$t\in(0,1/4)$ but not~\eqref{eq:nec2}. Summing the pointwise bound
-$(X_i-(1-2t))_+\le\sum_{j\ne i}(t-X_j)_+$ over $i=1,2,3$
-gives~\eqref{eq:wang}. For $t<1/4$ at most one $X_i$ exceeds $1-2t$, so
-one index suffices, and this gives~\eqref{eq:nec2}.
+$t\in(0,1/4)$ but not~\eqref{eq:nec2}.
 
 The example $r$ satisfies Wang's norm inequalities for every law-determined norm
 and every $s$, not only~\eqref{eq:wang}. For a bounded distribution it is enough to
