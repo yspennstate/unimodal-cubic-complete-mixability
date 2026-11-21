@@ -149,12 +149,13 @@ convexity give a second proof that $H$ is $3$-CM.
 
 Wang~\cite[Theorem~5]{Wan15} proved that if $F$ is $n$-CM with mean $\mu$
 and $X\sim F$, then
-\[
+\begin{equation}\label{eq:wangnorm}
 \|(X-s)_+\|\le(n-1)\|(X-s')_-\|\qquad\text{and}\qquad
 \|(X-s)_-\|\le(n-1)\|(X-s')_+\|,\qquad s'=\frac{n\mu-s}{n-1},
-\]
+\end{equation}
 for every real $s$ and every law-determined norm $\|\cdot\|$ (defined in
-Section~\ref{sec:endpoint}); we call these Wang's norm inequalities, and
+Section~\ref{sec:endpoint}), where $x_+=\max\{x,0\}$ and
+$x_-=\max\{-x,0\}$; we call these Wang's norm inequalities, and
 the first and second families are the inequalities on the left and on the
 right. For a bounded distribution all of them follow from the first family
 with the $L^1$ norm (Section~\ref{sec:endpoint}
@@ -164,7 +165,7 @@ distribution, the first family with the $L^1$ norm and $s=1-2t$ is
 \[
 \E\bigl(X-(1-2t)\bigr)_+\le2\,\E(t-X)_+\qquad\text{for every real }t,
 \]
-where $x_+=\max\{x,0\}$. If the distribution has a density $f$ that is
+If the distribution has a density $f$ that is
 continuous at $0$ and $1$, letting $t\downarrow0$ gives $f(0)\ge2f(1)$. So a
 unimodal density with mean $1/3$ that is continuous at $0$ and $1$ and has
 $f(0)<2f(1)$ is not $3$-CM, and Theorem~\ref{thm:sharp} supplies one that is
@@ -402,8 +403,8 @@ Section~\ref{sec:examples} is one of them, and it is not $3$-CM.
 
 \section{Two endpoint conditions}\label{sec:endpoint}
 
-We write $x_+=\max\{x,0\}$, $x_-=\max\{-x,0\}$ and $\mathbf 1\{\cdot\}$ for
-the indicator of an event.
+As in the introduction, $x_+=\max\{x,0\}$ and $x_-=\max\{-x,0\}$, and
+$\mathbf 1\{\cdot\}$ is the indicator of an event.
 
 \begin{lemma}\label{lem:necessary}
 Let $X_1,X_2,X_3$ be random variables with values in $[0,1]$, each with
@@ -475,16 +476,11 @@ gives $f(0)\ge f(1)$ for a density continuous at $0$ and $1$.
 A law-determined norm is a map from random variables to $[0,\infty]$ that
 is a norm, takes the same value on identically distributed variables and
 is monotone on nonnegative variables~\cite[Definition~5]{Wan15}.
-Wang~\cite[Theorem~5]{Wan15} proved that if $F$ is $n$-CM with mean $\mu$
-and $X\sim F$, then
-\[
-\|(X-s)_+\|\le(n-1)\|(X-s')_-\|\qquad\text{and}\qquad
-\|(X-s)_-\|\le(n-1)\|(X-s')_+\|
-\]
-for every law-determined norm $\|\cdot\|$, every $s\in\mathbb{R}$ and
-$s'=(n\mu-s)/(n-1)$. The second family for $X$ is the first family for
-$-X$, which is $n$-CM with mean $-\mu$: with $u=-s$, $(-X-u)_+=(X-s)_-$ and
-$(-X-u')_-=(X-s')_+$ for $u'=(-n\mu-u)/(n-1)=-s'$. For the $L^1$ norm the two families coincide, because
+These are the norms in Wang's norm inequalities~\eqref{eq:wangnorm}
+\cite[Theorem~5]{Wan15}. The second family for $X$ is the first family for
+$-X$, which is $n$-CM with mean $-\mu$: at the point $-s$ the paired point
+for $-X$ is $(-n\mu+s)/(n-1)=-s'$, and $(-X+s)_+=(X-s)_-$ and
+$(-X+s')_-=(X-s')_+$. For the $L^1$ norm the two families coincide, because
 $\E Y_+-\E(-Y)_+=\E Y$ and $(n-1)s'=n\mu-s$. Take the $L^1$ norm, $n=3$, $\mu=1/3$ and $s=1-2t$, so
 that $s'=t$. This gives
 \begin{equation}\label{eq:wang}
