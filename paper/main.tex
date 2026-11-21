@@ -32,7 +32,7 @@
 A distribution is $3$-completely mixable if it is the common distribution
 of three random variables whose sum is constant. We show that every unimodal
 probability density on $[0,1]$ that is a polynomial of degree at most three
-and has mean $1/3$, the smallest mean of a $3$-completely mixable
+and has mean $1/3$, the boundary mean, that is, the smallest mean of a $3$-completely mixable
 distribution whose support has endpoints $0$ and $1$, is
 $3$-completely mixable. Such a density is either decreasing, and then
 $3$-completely mixable by a theorem of Wang and Wang, or a mixture of
@@ -69,10 +69,10 @@ a+\frac{b-a}{n}\le\mu\le b-\frac{b-a}{n}
 is necessary for $F$ to be $n$-CM~\cite[Proposition~2.1(7)]{WW11}. We call
 $a+(b-a)/n$ and $b-(b-a)/n$ the \emph{boundary means}. Wang and
 Wang~\cite[Theorem~2.4 and Corollary~2.9]{WW11} proved that it is also
-sufficient when $F$ has a monotone density on $[a,b]$. Knott and
-Smith~\cite{KS06} gave results on radially symmetric joint distributions
-of three random variables whose sum is identically zero, and
-R\"uschendorf and Uckelmann~\cite{RU02} showed that a symmetric unimodal
+sufficient when $F$ has a monotone density on $[a,b]$.
+We call a density $f$ on $[a,b]$ \emph{unimodal} if there is $m\in[a,b]$
+such that $f$ is nondecreasing on $[a,m]$ and nonincreasing on $[m,b]$; the
+mode $m$ may be an endpoint. R\"uschendorf and Uckelmann~\cite{RU02} showed that a symmetric unimodal
 density is $n$-CM for $n\ge2$; see~\cite[Theorem~2.2]{WW11} for the statement
 in this form.
 Unimodality cannot be dropped there: Yin and Zhu~\cite[Example~2.3]{YZ17}
@@ -99,10 +99,7 @@ in~\eqref{eq:meancond} is an equality.
 The two theorems below settle a special case: $n=3$, the boundary mean
 $\mu=a+(b-a)/3$, and densities that are polynomials of low degree. By the
 affine invariance of complete mixability~\cite[Proposition~2.1(1)]{WW11} we
-may take $[a,b]=[0,1]$, so that $\mu=1/3$ and the constant sum is $1$. We
-call a density $f$ on $[0,1]$ \emph{unimodal} if there is $m\in[0,1]$ such
-that $f$ is nondecreasing on $[0,m]$ and nonincreasing on $[m,1]$; the mode
-$m$ may be an endpoint.
+may take $[a,b]=[0,1]$, so that $\mu=1/3$ and the constant sum is $1$.
 
 \begin{theorem}\label{thm:main}
 Let $f$ be a probability density on $[0,1]$ that is a polynomial of degree
@@ -119,6 +116,9 @@ $1/3$, but is not $3$-CM.
 The density in Theorem~\ref{thm:sharp} is given in~\eqref{eq:p}. By
 reflection $x\mapsto1-x$, both theorems hold at the other boundary mean
 $2/3$, and by affine maps at the boundary means of any interval $[a,b]$.
+For $n=3$ and cubic densities at a boundary mean, Theorem~\ref{thm:main}
+answers Question~(1) of the author's earlier paper~\cite[Section~6]{Shm26} in
+the affirmative (see the end of this section).
 
 We call a density on $[0,1]$ that is a polynomial of degree at most three a
 \emph{cubic density}. Let $g$ be a unimodal cubic density with mean $1/3$
@@ -130,11 +130,11 @@ $1/3$ is $2(1-x)$ (Remark~\ref{rem:concave}). What the known results do
 give is convexity: the $n$-CM distributions with a given mean form a
 convex set~\cite[Proposition~2.1(3)]{WW11}. So it suffices to write $g$ as
 a mixture of $3$-CM densities with mean $1/3$. Comparing coefficients
-(Proposition~\ref{prop:decomp}) shows that every polynomial $g$ of degree at
+(Proposition~\ref{prop:decomp}) shows that every polynomial $q$ of degree at
 most three with integral $1$ and mean $1/3$ satisfies
 \[
-g=-\frac{3g'(1)}4\,A+6g(1)\,B+\frac{g'(0)}4\,H,\qquad
--\frac{3g'(1)}4+6g(1)+\frac{g'(0)}4=1,
+q=-\frac{3q'(1)}4\,A+6q(1)\,B+\frac{q'(0)}4\,H,\qquad
+-\frac{3q'(1)}4+6q(1)+\frac{q'(0)}4=1,
 \]
 where
 \begin{equation}\label{eq:ABH}
@@ -142,7 +142,7 @@ A(x)=\tfrac{16}9-4x^2+\tfrac{20}9x^3,\qquad
 B(x)=\tfrac{11}6-5x^2+\tfrac{10}3x^3,\qquad
 H(x)=\tfrac43(1-x)^2(1+5x)
 \end{equation}
-are densities with mean $1/3$. The weights are nonnegative: $g(1)\ge 0$ because $g$ is a density, and
+are densities with mean $1/3$. For $q=g$ the weights are nonnegative: $g(1)\ge 0$ because $g$ is a density, and
 $g'(0)\ge 0\ge g'(1)$ because $g$ is unimodal with an interior mode. So $g$
 is a mixture of $A$, $B$ and $H$. The densities $A$ and $B$ are decreasing,
 so they are $3$-CM by the theorem of Wang and Wang. The coordinates of a
@@ -164,8 +164,7 @@ $x_-=\max\{-x,0\}$. A law-determined norm is a map from random variables to $[0,
 is a norm, takes the same value on identically distributed variables and
 is monotone on nonnegative variables~\cite[Definition~5]{Wan15}. We call the inequalities~\eqref{eq:wangnorm}
 Wang's norm inequalities; the first family is the one on the left. For a bounded distribution all of them follow from the first family
-with the $L^1$ norm (Section~\ref{sec:endpoint}
-and~\cite[Proposition~3.1]{Shm26}). For a $3$-CM
+with the $L^1$ norm (\cite[Proposition~3.1]{Shm26}). For a $3$-CM
 distribution on $[0,1]$ with mean $1/3$ and a random variable $X$ with this
 distribution, the first family with the $L^1$ norm and $s=1-2t$ is
 \[
@@ -199,8 +198,8 @@ For $n=3$ the quadratic density $\tfrac1{10}+\tfrac{27}{10}(2x-1)^2$ on $[0,1]$,
 which has mean $1/2$, satisfies Wang's norm inequalities and is not
 $3$-CM~\cite[Theorem~1.4 and Proposition~5.4]{Shm26}; examples for $n=4$ are
 also given there. The density $r$ is an example at the boundary mean $1/3$,
-and the second endpoint condition excludes it directly. For a bounded distribution with mean $\mu$ the $L^1$
-inequalities together say that $X$ is dominated by $n\mu-(n-1)X$ in the
+and the second endpoint condition excludes it directly. For a bounded distribution with mean $\mu$ the first family with the $L^1$
+norm says that $X$ is dominated by $n\mu-(n-1)X$ in the
 convex order~\cite[Theorem~1.3]{Shm26}, and Question~(1)
 of~\cite[Section~6]{Shm26} asks whether this domination implies
 $n$-complete mixability for unimodal densities that are not symmetric. The
@@ -550,7 +549,7 @@ by~\cite[Theorem~5]{Wan15} through~\eqref{eq:wang}.
 
 \subsection{Unimodality cannot be dropped}
 
-The polynomial
+The polynomial $r$ of the introduction,
 \[
 r(x)=3-8x+6x^2=6\Bigl(x-\frac23\Bigr)^2+\frac13
 \]
@@ -584,7 +583,7 @@ Is every unimodal cubic density on $[0,1]$ with mean in $(1/3,2/3)$ $3$-CM?
 
 The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme (grant agreement No.~101041711) and by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning. It was also supported by Heights Labs, by Convex Nexus Capital and by the Israel Science Foundation (ISF grants 2258/19 and 4101/25).
 
-This work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}. The method is described in~\cite{MathBrainPaper}.
+This work was done by Claude (Anthropic) and Codex (OpenAI) agents connected to Math Brain~\cite{MathBrainRepo} inside the Brain framework~\cite{BrainFramework}, with the method of~\cite{MathBrainPaper}.
 
 \section*{Declaration of competing interest}
 
@@ -592,7 +591,7 @@ The author holds equity in Heights Labs and in Convex Nexus Capital and has a ma
 
 \section*{Declaration of generative AI and AI-assisted technologies}
 
-This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are Lemma~\ref{lem:necessary} with the endpoint condition $f(0)\ge4f(1)$, the example $r$ at the boundary mean (an example at mean $1/2$ is in~\cite[Theorem~1.4]{Shm26}), and the examples of Section~\ref{sec:examples}. The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
+This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are Lemma~\ref{lem:necessary} with the endpoint condition $f(0)\ge4f(1)$ and the two examples of Section~\ref{sec:examples} (an example at mean $1/2$ is in~\cite[Theorem~1.4]{Shm26}). The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
 
 \section*{Data and code availability}
 
@@ -603,8 +602,6 @@ The script \texttt{check.py}, at \url{https://github.com/yspennstate/unimodal-cu
 \bibitem{BJW14} C.~Bernard, X.~Jiang and R.~Wang, \emph{Risk aggregation with dependence uncertainty}, Insurance Math. Econom. \textbf{54} (2014), 93--108. doi:10.1016/j.insmatheco.2013.11.005.
 
 \bibitem{GR81} N.~Gaffke and L.~R\"uschendorf, \emph{On a class of extremal problems in statistics}, Math. Operationsforsch. Statist. Ser. Optim. \textbf{12} (1981), 123--135. doi:10.1080/02331938108842712.
-
-\bibitem{KS06} M.~Knott and C.~S.~Smith, \emph{Choosing joint distributions so that the variance of the sum is small}, J. Multivariate Anal. \textbf{97} (2006), 1757--1765. doi:10.1016/j.jmva.2006.01.004.
 
 \bibitem{KL24} A.~Komisarski and J.~Labuschagne, \emph{The distributions of the mean of random vectors with fixed marginal distribution}, J. Theoret. Probab. \textbf{37} (2024), 2121--2129. doi:10.1007/s10959-023-01277-2.
 
