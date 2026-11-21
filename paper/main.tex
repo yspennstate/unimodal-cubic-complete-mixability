@@ -40,7 +40,7 @@ and at most one explicit density with an interior mode. Every $3$-completely mix
 $1/3$ that is continuous at $0$ and $1$ satisfies $f(0)\ge4f(1)$; a theorem
 of Wang gives $f(0)\ge2f(1)$. A unimodal quartic density violates the weaker inequality, so the degree bound
 cannot be raised. A quadratic density with mean $1/3$ that is not unimodal
-satisfies all the necessary norm inequalities of Wang but not $f(0)\ge4f(1)$, so unimodality cannot
+satisfies Wang's norm inequalities, which are necessary for complete mixability, but not $f(0)\ge4f(1)$, so unimodality cannot
 be dropped.
 \end{abstract}
 
@@ -115,23 +115,6 @@ $1/3$, but is not $3$-CM.
 The density in Theorem~\ref{thm:sharp} is given in~\eqref{eq:p}. By
 reflection $x\mapsto1-x$, both theorems hold at the other boundary mean
 $2/3$, and by affine maps at the boundary means of any interval $[a,b]$.
-Question~(1) of~\cite[Section~6]{Shm26} asks whether a unimodal density
-that is not symmetric, with mean $\mu$ and with $X$ dominated by
-$n\mu-(n-1)X$ in the convex order for $X$ distributed according to it, is
-$n$-CM. For bounded $X$ this domination is equivalent to Wang's norm
-inequalities~\eqref{eq:wangnorm} below~\cite[Theorem~1.3 and
-Proposition~3.1]{Shm26}. For $n=3$ and unimodal polynomial densities of
-degree at most three at a boundary mean, Theorem~\ref{thm:main} answers the
-question in the affirmative, because all of them are $3$-CM. The density of
-Theorem~\ref{thm:sharp} does not answer it, because it violates
-$f(0)\ge2f(1)$, which Wang's inequalities imply (see below). Without
-unimodality the answer is negative: for $n=3$ the quadratic density
-$\tfrac1{10}+\tfrac{27}{10}(2x-1)^2$ on $[0,1]$, which has mean $1/2$,
-satisfies Wang's inequalities and is not
-$3$-CM~\cite[Theorem~1.4 and Proposition~5.4]{Shm26}, and examples for $n=4$
-are also given there. The quadratic density $r$ of Section~\ref{sec:examples} is such an example at
-the boundary mean $1/3$, excluded by the inequality $f(0)\ge4f(1)$ of
-Lemma~\ref{lem:necessary}.
 
 We call a density on $[0,1]$ that is a polynomial of degree at most three a
 \emph{cubic density}. Let $f$ be a unimodal cubic density with mean $1/3$
@@ -208,11 +191,25 @@ unimodality assumption in Theorem~\ref{thm:main} cannot be dropped
 for $n=3$ (Section~\ref{sec:endpoint}), so the second endpoint condition
 does not follow from them.
 
-The
-decomposition~\eqref{eq:decomp}, the coupling of Lemma~\ref{lem:H}, the
-second endpoint condition and the examples of
-Section~\ref{sec:examples}, and with them Theorems~\ref{thm:main}
-and~\ref{thm:sharp}, are new.
+Question~(1) of~\cite[Section~6]{Shm26} asks whether a unimodal density
+that is not symmetric, with mean $\mu$ and with $X$ dominated by
+$n\mu-(n-1)X$ in the convex order for $X$ distributed according to it, is
+$n$-CM. For bounded $X$ this domination is equivalent to Wang's norm
+inequalities~\eqref{eq:wangnorm}~\cite[Theorem~1.3 and
+Proposition~3.1]{Shm26}. For $n=3$ and unimodal cubic densities at a
+boundary mean, Theorem~\ref{thm:main} answers the question in the
+affirmative. The density of Theorem~\ref{thm:sharp} does not answer it,
+because it violates the first endpoint condition, which Wang's norm
+inequalities imply. Without unimodality the answer is negative: for $n=3$
+the quadratic density $\tfrac1{10}+\tfrac{27}{10}(2x-1)^2$ on $[0,1]$,
+which has mean $1/2$, satisfies Wang's norm inequalities and is not
+$3$-CM~\cite[Theorem~1.4 and Proposition~5.4]{Shm26}, and examples for
+$n=4$ are also given there. The density $r$ is such an example at the
+boundary mean $1/3$, excluded by the second endpoint condition.
+
+The decomposition above (equation~\eqref{eq:decomp} in
+Section~\ref{sec:proof}), the coupling of Lemma~\ref{lem:H}, the second
+endpoint condition and the densities $p$ and $r$ are new.
 
 \section{Preliminaries}
 
@@ -506,7 +503,7 @@ $s\ge1$. It equals $(s+1)^2(3s^2-2s+7)/48$ for $-1\le s\le0$ and
 $(1-s)^2(7+26s-21s^2)/48$ for $0\le s\le1$, and both quadratic factors are
 positive on these intervals. So $r$ satisfies all of Wang's norm
 inequalities for $n=3$ and is not $3$-CM, and~\eqref{eq:nec2} does not
-follow from these inequalities.
+follow from Wang's norm inequalities.
 
 \section{Examples}\label{sec:examples}
 
