@@ -10,6 +10,7 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
 \numberwithin{equation}{section}
 
 \newcommand{\E}{\mathbb{E}}
@@ -129,11 +130,21 @@ $1/3$ is $2(1-x)$ (Remark~\ref{rem:concave}). What the known results do
 give is convexity: the $n$-CM distributions with a given mean form a
 convex set~\cite[Proposition~2.1(3)]{WW11}. So it suffices to write $g$ as
 a mixture of $3$-CM densities with mean $1/3$. Comparing coefficients
-(Proposition~\ref{prop:decomp}) writes $g$ as a mixture of three fixed
-cubic polynomials $A$, $B$ and $H$ with integral $1$ and mean $1/3$, given
-in Section~\ref{sec:proof}. The weights are $-3g'(1)/4$, $6g(1)$ and
-$g'(0)/4$. They are nonnegative: $g(1)\ge 0$ because $g$ is a density, and
-$g'(0)\ge 0\ge g'(1)$ because $g$ is unimodal with an interior mode. The densities $A$ and $B$ are decreasing with mean $1/3$, so they are
+(Proposition~\ref{prop:decomp}) shows that every polynomial $g$ of degree at
+most three with integral $1$ and mean $1/3$ satisfies
+\[
+g=-\frac{3g'(1)}4\,A+6g(1)\,B+\frac{g'(0)}4\,H,\qquad
+-\frac{3g'(1)}4+6g(1)+\frac{g'(0)}4=1,
+\]
+where
+\[
+A(x)=\tfrac{16}9-4x^2+\tfrac{20}9x^3,\qquad
+B(x)=\tfrac{11}6-5x^2+\tfrac{10}3x^3,\qquad
+H(x)=\tfrac43(1-x)^2(1+5x)
+\]
+are densities with mean $1/3$. The weights are nonnegative: $g(1)\ge 0$ because $g$ is a density, and
+$g'(0)\ge 0\ge g'(1)$ because $g$ is unimodal with an interior mode. So $g$
+is a mixture of $A$, $B$ and $H$. The densities $A$ and $B$ are decreasing with mean $1/3$, so they are
 $3$-CM by the theorem of Wang and Wang. Theorem~\ref{thm:main} therefore
 reduces to the single density $H$, which increases on $[0,1/5]$ and
 decreases on $[1/5,1]$. If the coordinates of a Dirichlet$(2,2,1)$ vector
@@ -153,11 +164,11 @@ and $X\sim F$, then
 \|(X-s)_+\|\le(n-1)\|(X-s')_-\|\qquad\text{and}\qquad
 \|(X-s)_-\|\le(n-1)\|(X-s')_+\|,\qquad s'=\frac{n\mu-s}{n-1},
 \end{equation}
-for every real $s$ and every law-determined norm $\|\cdot\|$ (defined in
-Section~\ref{sec:endpoint}), where $x_+=\max\{x,0\}$ and
-$x_-=\max\{-x,0\}$; we call these Wang's norm inequalities, and
-the first and second families are the inequalities on the left and on the
-right. For a bounded distribution all of them follow from the first family
+for every real $s$ and every law-determined norm $\|\cdot\|$, where $x_+=\max\{x,0\}$ and
+$x_-=\max\{-x,0\}$. A law-determined norm is a map from random variables to $[0,\infty]$ that
+is a norm, takes the same value on identically distributed variables and
+is monotone on nonnegative variables~\cite[Definition~5]{Wan15}. We call the inequalities~\eqref{eq:wangnorm}
+Wang's norm inequalities; the first family is the one on the left. For a bounded distribution all of them follow from the first family
 with the $L^1$ norm (Section~\ref{sec:endpoint}
 and~\cite[Proposition~3.1]{Shm26}). For a $3$-CM
 distribution on $[0,1]$ with mean $1/3$ and a random variable $X$ with this
@@ -170,6 +181,7 @@ continuous at $0$ and $1$, letting $t\downarrow0$ gives $f(0)\ge2f(1)$. So a
 unimodal density with mean $1/3$ that is continuous at $0$ and $1$ and has
 $f(0)<2f(1)$ is not $3$-CM, and Theorem~\ref{thm:sharp} supplies one that is
 a polynomial of degree four and strictly positive on $[0,1]$.
+
 Lemma~\ref{lem:necessary} removes the factor $2$ for small $t$,
 \[
 \E\bigl(X-(1-2t)\bigr)_+\le\E(t-X)_+\qquad\text{for }0<t<1/4,
@@ -183,11 +195,13 @@ endpoint condition and violates the second, so it is not $3$-CM, and the
 unimodality assumption in Theorem~\ref{thm:main} cannot be dropped
 (Section~\ref{sec:examples}). It satisfies all of Wang's norm inequalities
 for $n=3$ (Section~\ref{sec:endpoint}), so the second endpoint condition
-does not follow from them. Distributions that satisfy Wang's norm
-inequalities and are not $n$-CM, for $n=3,4$, are given
-in~\cite[Theorem~1.4]{Shm26}; there complete mixability is excluded
-by~\cite[Lemma~5.1 and Proposition~5.4]{Shm26}, not by an
-endpoint condition. For a bounded distribution with mean $\mu$ the $L^1$
+does not follow from them.
+
+For $n=3$ the quadratic density $\tfrac1{10}+\tfrac{27}{10}(2x-1)^2$ on $[0,1]$,
+which has mean $1/2$, satisfies Wang's norm inequalities and is not
+$3$-CM~\cite[Theorem~1.4 and Proposition~5.4]{Shm26}; examples for $n=4$ are
+also given there. The density $r$ is an example at the boundary mean $1/3$,
+and the second endpoint condition excludes it directly. For a bounded distribution with mean $\mu$ the $L^1$
 inequalities together say that $X$ is dominated by $n\mu-(n-1)X$ in the
 convex order~\cite[Theorem~1.3]{Shm26}, and Question~(1)
 of~\cite[Section~6]{Shm26} asks whether this domination implies
@@ -471,15 +485,7 @@ distribution $F$ and sum $1$, thresholds $a_j=a_k=\varepsilon$ give
 $2\,\PP(X<\varepsilon)\ge\PP(X>1-2\varepsilon)$ for $X\sim F$, and letting $\varepsilon\to0$
 gives $f(0)\ge f(1)$ for a density continuous at $0$ and $1$.
 
-A law-determined norm is a map from random variables to $[0,\infty]$ that
-is a norm, takes the same value on identically distributed variables and
-is monotone on nonnegative variables~\cite[Definition~5]{Wan15}.
-These are the norms in Wang's norm inequalities~\eqref{eq:wangnorm}
-\cite[Theorem~5]{Wan15}. The second family for $X$ is the first family for
-$-X$, which is $n$-CM with mean $-\mu$: at the point $-s$ the paired point
-for $-X$ is $(-n\mu+s)/(n-1)=-s'$, and $(-X+s)_+=(X-s)_-$ and
-$(-X+s')_-=(X-s')_+$. For the $L^1$ norm the two families coincide, because
-$\E Y_+-\E(-Y)_+=\E Y$ and $(n-1)s'=n\mu-s$. Take the $L^1$ norm, $n=3$, $\mu=1/3$ and $s=1-2t$, so
+In Wang's norm inequalities~\eqref{eq:wangnorm} take the $L^1$ norm, $n=3$, $\mu=1/3$ and $s=1-2t$, so
 that $s'=t$. This gives
 \begin{equation}\label{eq:wang}
 \E\bigl(X-(1-2t)\bigr)_+\le2\,\E(t-X)_+,
@@ -496,9 +502,7 @@ The example $r$ satisfies Wang's norm inequalities for every law-determined norm
 and every $s$, not only~\eqref{eq:wang}. For a bounded distribution it is enough to
 check $\|(X-s)_+\|\le(n-1)\|(X-s')_-\|$ for the $L^1$ norm and every real
 $s$~\cite[Proposition~3.1]{Shm26}; it then says that $X$ is dominated by
-$n\mu-(n-1)X$ in the convex order~\cite[Theorem~1.3]{Shm26}. The second
-family needs no separate check, since $X$ is dominated by $n\mu-(n-1)X$ in
-the convex order exactly when $-X$ is dominated by $n(-\mu)-(n-1)(-X)$. With $n=3$,
+$n\mu-(n-1)X$ in the convex order~\cite[Theorem~1.3]{Shm26}. With $n=3$,
 $\mu=1/3$ it reads $\E(X-s)_+\le\E(1-2X-s)_+$ for every real $s$. For $X$ with density $r$
 the difference $\E(1-2X-s)_+-\E(X-s)_+$ vanishes for $s\le-1$ and for
 $s\ge1$. It equals $(s+1)^2(3s^2-2s+7)/48$ for $-1\le s\le0$ and
@@ -581,9 +585,11 @@ comparing coefficients gives $u/4+3v/4+6w=30\mu-9$. A unimodal cubic
 density with mode in $(0,1)$ has $u,v,w\ge0$, so its mean is at least
 $3/10>1/4$. Hence a unimodal cubic density with mean $1/n\le1/4$ has mode
 $0$ (mode $1$ forces mean at least $1/2$, as in the proof of
-Theorem~\ref{thm:main}), and it is $n$-CM by Lemma~\ref{lem:monotone}. We do
-not know whether every unimodal cubic density on $[0,1]$ with mean in
-$(1/3,2/3)$ is $3$-CM.
+Theorem~\ref{thm:main}), and it is $n$-CM by Lemma~\ref{lem:monotone}.
+
+\begin{question}
+Is every unimodal cubic density on $[0,1]$ with mean in $(1/3,2/3)$ $3$-CM?
+\end{question}
 
 By Lemma~\ref{lem:necessary}, a $3$-CM density on $[0,1]$ with mean $1/3$
 that is continuous at the endpoints satisfies $f(0)\ge4f(1)$. For a cubic
@@ -607,7 +613,7 @@ The author holds equity in Heights Labs and in Convex Nexus Capital and has a ma
 
 \section*{Declaration of generative AI and AI-assisted technologies}
 
-This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are inequality~\eqref{eq:nec2}, the fact that $r$ satisfies all of Wang's norm inequalities for $n=3$, and the examples of Section~\ref{sec:examples}. The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
+This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are inequality~\eqref{eq:nec2}, the example $r$ at the boundary mean (an example at mean $1/2$ is in~\cite[Theorem~1.4]{Shm26}), and the examples of Section~\ref{sec:examples}. The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
 
 \section*{Data and code availability}
 
