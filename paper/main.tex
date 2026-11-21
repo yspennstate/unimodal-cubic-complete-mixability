@@ -118,9 +118,20 @@ $2/3$, and by affine maps at the boundary means of any interval $[a,b]$.
 Question~(1) of~\cite[Section~6]{Shm26} asks whether a unimodal density
 that is not symmetric, with mean $\mu$ and with $X$ dominated by
 $n\mu-(n-1)X$ in the convex order for $X$ distributed according to it, is
-$n$-CM. For $n=3$ and unimodal polynomial densities of degree at most three
-at a boundary mean, Theorem~\ref{thm:main} answers it in the affirmative,
-because all of them are $3$-CM.
+$n$-CM. For bounded $X$ this domination is equivalent to Wang's norm
+inequalities~\eqref{eq:wangnorm} below~\cite[Theorem~1.3 and
+Proposition~3.1]{Shm26}. For $n=3$ and unimodal polynomial densities of
+degree at most three at a boundary mean, Theorem~\ref{thm:main} answers the
+question in the affirmative, because all of them are $3$-CM. The density of
+Theorem~\ref{thm:sharp} does not answer it, because it violates
+$f(0)\ge2f(1)$, which Wang's inequalities imply (see below). Without
+unimodality the answer is negative: for $n=3$ the quadratic density
+$\tfrac1{10}+\tfrac{27}{10}(2x-1)^2$ on $[0,1]$, which has mean $1/2$,
+satisfies Wang's inequalities and is not
+$3$-CM~\cite[Theorem~1.4 and Proposition~5.4]{Shm26}, and examples for $n=4$
+are also given there. The quadratic density $r$ of Section~\ref{sec:examples} is such an example at
+the boundary mean $1/3$, excluded by the inequality $f(0)\ge4f(1)$ of
+Lemma~\ref{lem:necessary}.
 
 We call a density on $[0,1]$ that is a polynomial of degree at most three a
 \emph{cubic density}. Let $f$ be a unimodal cubic density with mean $1/3$
@@ -152,8 +163,8 @@ Dirichlet$(2,2,1)$ vector, put in uniformly random order, each have
 density $H$ and sum to $1$, so $H$ is $3$-CM (Lemma~\ref{lem:H}). Since
 $H$ is also a mixture of a concave density and a nonincreasing density,
 both with mean $1/3$ (Proposition~\ref{prop:mixture}), Theorem~\ref{thm:main}
-follows as well from the decomposition, the theorems~\cite[Theorem~2.4]{WW11}
-and~\cite[Theorem~4.2]{PWW12}, and convexity, without Lemma~\ref{lem:H}.
+follows as well from the decomposition, Lemma~\ref{lem:monotone},
+\cite[Theorem~4.2]{PWW12} and convexity, without Lemma~\ref{lem:H}.
 
 Wang~\cite[Theorem~5]{Wan15} proved that if $F$ is $n$-CM with mean $\mu$
 and $X\sim F$, then
@@ -197,14 +208,7 @@ unimodality assumption in Theorem~\ref{thm:main} cannot be dropped
 for $n=3$ (Section~\ref{sec:endpoint}), so the second endpoint condition
 does not follow from them.
 
-For $n=3$ the quadratic density $\tfrac1{10}+\tfrac{27}{10}(2x-1)^2$ on $[0,1]$,
-which has mean $1/2$, satisfies Wang's norm inequalities and is not
-$3$-CM~\cite[Theorem~1.4 and Proposition~5.4]{Shm26}; examples for $n=4$ are
-also given there. The density $r$ is an example at the boundary mean $1/3$,
-and the second endpoint condition excludes it directly. For a bounded distribution with mean $\mu$ the first family with the $L^1$
-norm is the convex-order domination in Question~(1)~\cite[Theorem~1.3]{Shm26}.
-The density of Theorem~\ref{thm:sharp} is not a counterexample to that
-question, because it violates $f(0)\ge2f(1)$. The
+The
 decomposition~\eqref{eq:decomp}, the coupling of Lemma~\ref{lem:H}, the
 second endpoint condition and the examples of
 Section~\ref{sec:examples}, and with them Theorems~\ref{thm:main}
@@ -212,14 +216,17 @@ and~\ref{thm:sharp}, are new.
 
 \section{Preliminaries}
 
-\begin{lemma}[{\cite[Theorem~2.4]{WW11}}]\label{lem:monotone}
+\begin{lemma}\label{lem:monotone}
 If $f$ is a nonincreasing probability density on $[0,1]$ with mean at least
 $1/n$, then $f$ is $n$-CM.
 \end{lemma}
 
-Theorem~2.4 of~\cite{WW11} is stated for decreasing densities in the
-non-strict sense, and its proof covers a nonincreasing density on $[0,1]$
-extended by zero to $[0,a]$, $a\ge1$.
+\begin{proof}
+Let $\mu$ be the mean of $f$. Since $f$ is nonincreasing, its essential
+support is $[0,b]$ for some $b\le1$, and $\mu\le b/2$. Hence
+$b/n\le1/n\le\mu\le b/2\le b-b/n$, so~\eqref{eq:meancond} holds and $f$ is
+$n$-CM by~\cite[Corollary~2.9]{WW11}.
+\end{proof}
 
 \begin{lemma}[{\cite[Proposition~2.1(3)]{WW11}}]\label{lem:convex}
 If $F$ and $G$ are $n$-CM, both with mean $\mu$, then $\lambda
