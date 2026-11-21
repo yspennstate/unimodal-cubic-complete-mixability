@@ -34,13 +34,13 @@ of three random variables whose sum is constant. We show that every unimodal
 probability density on $[0,1]$ that is a polynomial of degree at most three
 and has mean $1/3$ is $3$-completely mixable. The mean $1/3$ is the least
 mean of a $3$-completely mixable distribution whose support has endpoints
-$0$ and $1$. The proof writes such a density as a mixture of decreasing
+$0$ and $1$. The proof writes such a density as a mixture of nonincreasing
 densities, which are $3$-completely mixable by a theorem of Wang and Wang,
 and at most one explicit density with an interior mode. Every $3$-completely mixable density $f$ on $[0,1]$ with mean
 $1/3$ that is continuous at $0$ and $1$ satisfies $f(0)\ge4f(1)$; a theorem
 of Wang gives $f(0)\ge2f(1)$. A unimodal quartic density violates the weaker inequality, so the degree bound
 cannot be raised. A quadratic density with mean $1/3$ that is not unimodal
-satisfies Wang's norm inequalities but not $f(0)\ge4f(1)$, so unimodality cannot
+satisfies all the necessary norm inequalities of Wang but not $f(0)\ge4f(1)$, so unimodality cannot
 be dropped.
 \end{abstract}
 
@@ -96,7 +96,7 @@ question is of particular interest when one of the inequalities
 in~\eqref{eq:meancond} is an equality.
 
 The two theorems below settle a special case: $n=3$, the boundary mean
-$\mu=a+(b-a)/3$, and densities that are polynomials of low degree. By the
+$\mu=a+(b-a)/3$, and densities that are polynomials of degree at most three. By the
 affine invariance of complete mixability~\cite[Proposition~2.1(1)]{WW11} we
 may take $[a,b]=[0,1]$, so that $\mu=1/3$ and the constant sum is $1$.
 
@@ -146,7 +146,7 @@ H(x)=\tfrac43(1-x)^2(1+5x)
 \end{equation}
 are densities with mean $1/3$. For $g=f$ the weights are nonnegative: $f(1)\ge 0$ because $f$ is a density, and
 $f'(0)\ge 0\ge f'(1)$ because $f$ is unimodal with an interior mode. So $f$
-is a mixture of $A$, $B$ and $H$. The densities $A$ and $B$ are decreasing,
+is a mixture of $A$, $B$ and $H$. The densities $A$ and $B$ are nonincreasing,
 so they are $3$-CM by the theorem of Wang and Wang. The coordinates of a
 Dirichlet$(2,2,1)$ vector, put in uniformly random order, each have
 density $H$ and sum to $1$, so $H$ is $3$-CM (Lemma~\ref{lem:H}). Since
@@ -165,7 +165,7 @@ for every real $s$ and every law-determined norm $\|\cdot\|$, where $x_+=\max\{x
 $x_-=\max\{-x,0\}$. A law-determined norm is a map from random variables to $[0,\infty]$ that
 is a norm, takes the same value on identically distributed variables and
 is monotone on nonnegative variables~\cite[Definition~5]{Wan15}. We call the inequalities~\eqref{eq:wangnorm}
-Wang's norm inequalities; the first family is the one on the left. For a bounded distribution all of them follow from the first family
+Wang's norm inequalities, and the inequalities $\|(X-s)_+\|\le(n-1)\|(X-s')_-\|$ their first family. For a bounded distribution all of them follow from the first family
 with the $L^1$ norm~\cite[Proposition~3.1]{Shm26}. For a $3$-CM
 distribution on $[0,1]$ with mean $1/3$ and a random variable $X$ with this
 distribution, the first family with the $L^1$ norm and $s=1-2t$ is
@@ -185,10 +185,11 @@ Lemma~\ref{lem:necessary} removes the factor $2$ for small $t$,
 and therefore $f(0)\ge4f(1)$. We call $f(0)\ge2f(1)$ the first and
 $f(0)\ge4f(1)$ the second \emph{endpoint condition}. The tail inequalities
 of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} for variables with
-constant sum give $f(0)\ge f(1)$ (Section~\ref{sec:endpoint}). For identical
-marginals, the mean inequality of Wang and Wang's necessary conditions for
-joint mixability~\cite[Theorem~2.1]{WW16} is the mean condition, and their
-norm inequality holds for every distribution when $n\ge2$. The density
+constant sum give $f(0)\ge f(1)$ (Section~\ref{sec:endpoint}). The necessary conditions for joint
+mixability of Wang and Wang~\cite[Theorem~2.1]{WW16} give nothing more
+for identical marginals: their first condition reduces
+to~\eqref{eq:meancond}, and their second, an inequality between norms,
+holds for every distribution when $n\ge2$. The density
 $r(x)=3-8x+6x^2$ has mean $1/3$ and is not unimodal. It satisfies the first
 endpoint condition and violates the second, so it is not $3$-CM, and the
 unimodality assumption in Theorem~\ref{thm:main} cannot be dropped
@@ -203,10 +204,11 @@ also given there. The density $r$ is an example at the boundary mean $1/3$,
 and the second endpoint condition excludes it directly. For a bounded distribution with mean $\mu$ the first family with the $L^1$
 norm is the convex-order domination in Question~(1)~\cite[Theorem~1.3]{Shm26}.
 The density of Theorem~\ref{thm:sharp} is not a counterexample to that
-question, because it violates $f(0)\ge2f(1)$.
-
-Theorems~\ref{thm:main} and~\ref{thm:sharp}, the decomposition~\eqref{eq:decomp}
-and the second endpoint condition are new.
+question, because it violates $f(0)\ge2f(1)$. The
+decomposition~\eqref{eq:decomp}, the coupling of Lemma~\ref{lem:H}, the
+second endpoint condition and the examples of
+Section~\ref{sec:examples}, and with them Theorems~\ref{thm:main}
+and~\ref{thm:sharp}, are new.
 
 \section{Preliminaries}
 
@@ -215,9 +217,9 @@ If $f$ is a nonincreasing probability density on $[0,1]$ with mean at least
 $1/n$, then $f$ is $n$-CM.
 \end{lemma}
 
-In~\cite{WW11} `decreasing' allows flat parts: the last step of the proof
-of Theorem~2.4 there treats a decreasing density on $[0,1]$, extended by
-zero, as a decreasing density on $[0,a]$, $a\ge1$.
+Theorem~2.4 of~\cite{WW11} is stated for decreasing densities in the
+non-strict sense, and its proof covers a nonincreasing density on $[0,1]$
+extended by zero to $[0,a]$, $a\ge1$.
 
 \begin{lemma}[{\cite[Proposition~2.1(3)]{WW11}}]\label{lem:convex}
 If $F$ and $G$ are $n$-CM, both with mean $\mu$, then $\lambda
@@ -384,7 +386,7 @@ f(1-x)$ for $x\ge1/2$, and
 \]
 so the mean is at least $1/2$, a contradiction.
 
-If $m=0$, then $f$ is decreasing on $[0,1]$ with mean $1/3$, and it is
+If $m=0$, then $f$ is nonincreasing on $[0,1]$ with mean $1/3$, and it is
 $3$-CM by Lemma~\ref{lem:monotone}.
 
 If $0<m<1$, take $g=f$ in~\eqref{eq:uvw}. Since $f$ is nondecreasing near
@@ -402,7 +404,7 @@ $g'(0)\ge0\ge g'(1)$, the polynomial $g'$ would vanish in $[0,x_1)$, in
 $(x_1,x_2)$ and in $(x_2,1]$. It has degree at most two, so $g'=0$ and $g$ would
 be constant, with mean $1/2$. Together with the proof above, this
 shows that a cubic density with mean $1/3$ is unimodal exactly when it is
-decreasing or satisfies $u,v,w\ge0$. The cubic densities with mean $1/3$
+nonincreasing or satisfies $u,v,w\ge0$. The cubic densities with mean $1/3$
 that are not unimodal have $u<0$ or $v<0$. The quadratic $r$ of
 Section~\ref{sec:examples} is one of them, and it is not $3$-CM.
 \end{remark}
@@ -522,7 +524,7 @@ unimodal probability density with mean $1/3$. It violates $f(0)\ge2f(1)$,
 so it is not $3$-CM by Lemma~\ref{lem:necessary}, or by~\eqref{eq:wang}.
 
 To obtain a strictly positive example, take the mixture of $p_0$ with
-the decreasing density $2(1-x)$, which has mean $1/3$, with weights
+the nonincreasing density $2(1-x)$, which has mean $1/3$, with weights
 $99/100$ and $1/100$:
 \begin{equation}\label{eq:p}
 p(x)=\frac{99}{100}p_0(x)+\frac1{100}\cdot2(1-x).
@@ -591,7 +593,7 @@ The author holds equity in Heights Labs and in Convex Nexus Capital and has a ma
 
 \section*{Declaration of generative AI and AI-assisted technologies}
 
-This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are inequality~\eqref{eq:nec2} of Lemma~\ref{lem:necessary}, with the endpoint condition $f(0)\ge4f(1)$, and the two examples of Section~\ref{sec:examples} (an example at mean $1/2$ is in~\cite[Theorem~1.4]{Shm26}). The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
+This paper is part of a broader research project on proving open problems with AI systems. The work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo} and working together inside the Brain framework~\cite{BrainFramework}; the method is described in~\cite{MathBrainPaper}. OpenAI's Codex (GPT-6.1) proposed the decomposition of Proposition~\ref{prop:decomp}, the coupling of Lemma~\ref{lem:H}, the proofs of Lemma~\ref{lem:necessary} and the examples of Section~\ref{sec:examples}. A second Codex run audited them. A Claude audit run proposed the mixture of Proposition~\ref{prop:mixture}. Anthropic's Claude (Opus~5.5) checked every identity in exact arithmetic, read at their sources the results used in the proofs, and wrote the text. The theorem on monotone densities and the convexity used here are due to Wang and Wang~\cite{WW11}, and the theorem on concave densities to Puccetti, Wang and Wang~\cite{PWW12}. The question is Open Problem~10 of Wang~\cite{Wan15}. The reduction of Wang's norm inequalities to their $L^1$ case for bounded distributions is from~\cite[Proposition~3.1]{Shm26}. The tail inequalities of Komisarski and Labuschagne~\cite[Corollary~2]{KL24} give $f(0)\ge f(1)$. The new results are the identity~\eqref{eq:decomp}, which reduces every unimodal cubic density with mean $1/3$ and an interior mode to $A$, $B$ and $H$, and the explicit coupling of Lemma~\ref{lem:H}. Also new are inequality~\eqref{eq:nec2} of Lemma~\ref{lem:necessary}, with the endpoint condition $f(0)\ge4f(1)$, and the two examples of Section~\ref{sec:examples} (an example at mean $1/2$ is in~\cite[Theorem~1.4]{Shm26}), and with them Theorems~\ref{thm:main} and~\ref{thm:sharp}. The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
 
 \section*{Data and code availability}
 
