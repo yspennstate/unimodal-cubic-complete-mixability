@@ -310,15 +310,15 @@ H(x)-H(x_\sigma)-H'(\sigma)(\sigma-x_\sigma), & 0\le x\le x_\sigma,\\
 and $\delta_\sigma=H-\kappa_\sigma$. The two formulas for $\kappa_\sigma$ agree at $x_\sigma$,
 and so do their derivatives, both equal to $H'(\sigma)$. Since $H''<0$ on
 $[0,3/5)\supset[0,x_\sigma]$, the function $\kappa_\sigma$ is concave on $[0,\sigma]$. It
-vanishes at $\sigma$, and $\kappa_\sigma(0)>0$, since
+vanishes at $\sigma$, and
 \[
-\kappa_\sigma(0)=-\tfrac4{75}\bigl(625\sigma^3-1125\sigma^2+615\sigma-108\bigr)
+\kappa_\sigma(0)=-\tfrac4{75}\,\chi(\sigma),\qquad
+\chi(\sigma)=625\sigma^3-1125\sigma^2+615\sigma-108.
 \]
-is positive on $[9/10,19/20]$: with
-$\chi(\sigma)=625\sigma^3-1125\sigma^2+615\sigma-108$, the derivative
-$\chi'(\sigma)=1875\sigma^2-2250\sigma+615$ has roots
-$3/5\pm2\sqrt5/25<9/10$, so $\chi$ increases on $[9/10,19/20]$, and
-$\chi(19/20)=-205/64$; hence $\kappa_\sigma(0)\ge\tfrac4{75}\cdot\tfrac{205}{64}=\tfrac{41}{240}$. So
+The derivative $\chi'(\sigma)=1875\sigma^2-2250\sigma+615$ has roots
+$3/5\pm2\sqrt5/25<9/10$, so $\chi$ increases on $[9/10,19/20]$ and
+$\chi(\sigma)\le\chi(19/20)=-205/64$ there. Hence
+$\kappa_\sigma(0)\ge\tfrac4{75}\cdot\tfrac{205}{64}=\tfrac{41}{240}>0$. So
 $\kappa_\sigma>0$ on $[0,\sigma)$. The function $\delta_\sigma$ is constant on $[0,x_\sigma]$,
 has derivative $H'(x)-H'(\sigma)\le0$ on $[x_\sigma,\sigma]$, and equals $H$ on $[\sigma,1]$,
 where $H$ is nonincreasing. Being continuous, $\delta_\sigma$ is nonincreasing on
@@ -476,7 +476,8 @@ and $X\sim F$, then
 \]
 for every law-determined norm $\|\cdot\|$, every $s\in\mathbb{R}$ and
 $s'=(n\mu-s)/(n-1)$. The second family for $X$ is the first family for
-$-X$. For the $L^1$ norm the two families coincide, because
+$-X$, which is $n$-CM with mean $-\mu$: with $u=-s$, $(-X-u)_+=(X-s)_-$ and
+$(-X-u')_-=(X-s')_+$ for $u'=(-n\mu-u)/(n-1)=-s'$. For the $L^1$ norm the two families coincide, because
 $\E Y_+-\E(-Y)_+=\E Y$ and $(n-1)s'=n\mu-s$. Take the $L^1$ norm, $n=3$, $\mu=1/3$ and $s=1-2t$, so
 that $s'=t$. This gives
 \begin{equation}\label{eq:wang}
