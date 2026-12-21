@@ -1,5 +1,7 @@
 # Complete mixability of unimodal cubic densities at the boundary mean
 
+The paper: [main.pdf](paper/main.pdf)
+
 Code for the paper "Complete mixability of unimodal cubic densities at the boundary mean" (Y. Shmalo).
 
 The paper shows that every unimodal probability density on [0,1] that is a polynomial of degree at most three and has mean 1/3 is 3-completely mixable, and gives a strictly positive unimodal quartic density with mean 1/3 that is not.
