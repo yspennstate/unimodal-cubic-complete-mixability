@@ -1,5 +1,7 @@
 # Complete mixability of unimodal cubic densities at the boundary mean
 
+Zenodo: [doi:10.5281/zenodo.24408002](https://doi.org/10.5281/zenodo.24408002) (all versions).
+
 The paper: [main.pdf](paper/main.pdf)
 
 Code for the paper "Complete mixability of unimodal cubic densities at the boundary mean" (Y. Shmalo).
